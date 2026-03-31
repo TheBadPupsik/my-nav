@@ -1,0 +1,16 @@
+[
+    {
+        "id": "1",
+        "name": "Laptop",
+        "price": 400000,
+        "desc": "Something cool....",
+        "img": "https://oneservice.net.ua/wp-content/uploads/2020/01/32.png"
+    },
+    {
+        "id": "2",
+        "name": "Monitor",
+        "price": 20000,
+        "desc": "Jjoijgpsfkspgjf...",
+        "img": "https://www.aks.ua/images/products/bfede6a88e5b4aa35173a64712be151b_small.webp"
+    }
+]
